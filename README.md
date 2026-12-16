@@ -1,15 +1,14 @@
 <h1 align="center">Hi, I'm Nishank 👋</h1>
 
 <p align="center">
-  Computer Science Student | Exploring Generative AI & Backend Development
+  Computer Science Student | Exploring Software Development & Generative AI
 </p>
 
 <p align="center">
-  <a href="https://github.com/Nishank-git">
-    <img src="https://img.shields.io/badge/GitHub-Nishank--git-181717?style=flat&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Generative%20AI-blue?style=flat" />
-  <img src="https://img.shields.io/badge/Learning-Python-yellow?style=flat&logo=python" />
+  <img src="https://img.shields.io/badge/C++-Learning-blue?logo=cplusplus" />
+  <img src="https://img.shields.io/badge/Python-Learning-yellow?logo=python" />
+  <img src="https://img.shields.io/badge/SQL-Learning-blue?logo=postgresql" />
+  <img src="https://img.shields.io/badge/MongoDB-Learning-green?logo=mongodb" />
 </p>
 
 ---
@@ -17,23 +16,27 @@
 ### 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science student
-- 🤖 Exploring LLMs, RAG and AI applications
-- 🐍 Learning Python and backend development
-- 🌱 Interested in open-source contributions
-- 🚀 Preparing for GSoC 2027
+- 💻 Learning C++, Python and Backend Development
+- 🗄️ Exploring SQL and MongoDB
+- 🤖 Interested in Generative AI and AI-powered applications
+- 🚀 Preparing for GSoC 2027 and open-source contributions
 
-### 🛠️ Currently Learning
+### 🧠 Areas I'm Exploring
 
-Python · Git · GitHub · APIs · RAG
+- Programming: C++, Python
+- Backend: APIs, SQL, MongoDB
+- Generative AI: LLMs, Prompt Engineering, RAG, Embeddings, AI Agents
+- Tools: Git, GitHub, VS Code
 
-### 🎯 2027 Goals
+### 🎯 My Goals
 
-- Build practical GenAI projects
+- Build real-world software projects
+- Develop practical AI applications
+- Improve problem-solving and development skills
 - Contribute to open-source projects
-- Participate in Google Summer of Code
 
 ---
 
 <p align="center">
-  <i>Learning by building. Improving one project at a time. 🚀</i>
+  <i>Learning, building and improving every day. 🚀</i>
 </p>
